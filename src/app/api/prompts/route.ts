@@ -9,6 +9,8 @@ export async function GET(request: NextRequest) {
     
     const gameType = (rawGameType === 'NEVER_HAVE_I_EVER') 
       ? GameType.NEVER_HAVE_I_EVER 
+      : (rawGameType === 'CHARADES')
+      ? GameType.CHARADES
       : GameType.TRUTH_OR_DARE;
 
     const prompts = await prisma.prompt.findMany({

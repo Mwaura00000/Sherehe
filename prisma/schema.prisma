@@ -21,12 +21,21 @@ enum DifficultyLevel {
 enum GameType {
   TRUTH_OR_DARE
   NEVER_HAVE_I_EVER
+  CHARADES
+}
+
+enum Category {
+  MOVIES
+  SHENG
+  ACTIONS
+  OBJECTS
 }
 
 model Prompt {
   id        String           @id @default(uuid())
-  type      PromptType
+  type      PromptType?
   level     DifficultyLevel?
+  category  Category?
   text      String
   gameType  GameType         @default(TRUTH_OR_DARE)
   createdAt DateTime         @default(now())

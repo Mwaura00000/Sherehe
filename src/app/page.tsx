@@ -122,15 +122,13 @@ export default function Home() {
             </div>
           </div>
 
-          {/* CHARADES - COMING SOON */}
-          <div className="bg-gray-100 rounded-2xl border-4 border-black shadow-neo-lg overflow-hidden flex flex-col relative grayscale opacity-70">
-            <span className="coming-soon-ribbon">Soon</span>
-            
+          {/* CHARADES - ACTIVE */}
+          <div className="bg-white rounded-2xl border-4 border-black shadow-neo-lg overflow-hidden flex flex-col group transition-all duration-200 hover:-translate-y-1 hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] bg-white">
             {/* Card Header Illustration Area */}
             <div className="bg-neo-blue p-8 flex items-center justify-center border-b-4 border-black relative overflow-hidden h-48">
               <div className="relative z-10 flex items-center justify-center gap-4">
                 <div className="bg-white p-4 border-4 border-black rounded-2xl shadow-neo rotate-[-5deg]">
-                  <span className="text-xl font-black uppercase text-black">ACT</span>
+                  <span className="text-xl font-black uppercase text-black">ACT 🎭</span>
                 </div>
               </div>
             </div>
@@ -139,21 +137,24 @@ export default function Home() {
             <div className="p-6 flex flex-col justify-between flex-grow">
               <div>
                 <div className="flex justify-between items-start mb-2">
-                  <h2 className="text-2xl md:text-3xl font-black uppercase tracking-wide text-gray-700">
+                  <h2 className="text-2xl md:text-3xl font-black uppercase tracking-wide">
                     Charades
                   </h2>
+                  <span className="bg-neo-green border-2 border-black font-black text-xs px-2.5 py-1 rounded-md uppercase">
+                    Playable
+                  </span>
                 </div>
-                <p className="text-gray-500 font-bold mb-6 text-sm md:text-base">
-                  Act it out! Mimic local celebs, Matatu routes, or popular Kenyan songs. No talking allowed, just wild gestures.
+                <p className="text-gray-600 font-bold mb-6 text-sm md:text-base">
+                  Act it out! Mimic local celebs, Sheng phrases, Matatu routes, or popular Kenyan songs. No talking allowed, just wild gestures!
                 </p>
               </div>
 
-              <button 
-                disabled 
-                className="w-full bg-gray-300 text-gray-500 font-black text-xl py-4 px-6 border-4 border-gray-400 rounded-2xl uppercase tracking-wider cursor-not-allowed"
+              <Link 
+                href="/charades/setup" 
+                className="block text-center bg-neo-green hover:bg-[#00E676] text-black font-black text-xl py-4 px-6 border-4 border-black rounded-2xl shadow-neo neo-btn-press cursor-pointer uppercase tracking-wider"
               >
-                Locked
-              </button>
+                Let's Play
+              </Link>
             </div>
           </div>
 

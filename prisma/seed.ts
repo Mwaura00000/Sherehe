@@ -1,10 +1,11 @@
-import { PrismaClient, DifficultyLevel, PromptType, GameType } from '@prisma/client';
+import { PrismaClient, DifficultyLevel, PromptType, GameType, Category } from '@prisma/client';
 import { PrismaPg } from '@prisma/adapter-pg';
 import { Pool } from 'pg';
 import fs from 'fs';
 import path from 'path';
 
 const connectionString = process.env.DATABASE_URL;
+// Use max: 1 to prevent connection exhaustion on Neon serverless databases
 const pool = new Pool({ connectionString, max: 1 });
 const adapter = new PrismaPg(pool);
 const prisma = new PrismaClient({ adapter });
@@ -40,6 +41,7 @@ async function main() {
     .map((p: any) => ({
       type: p.type as PromptType,
       level: p.level as DifficultyLevel,
+      category: null,
       text: p.text,
       gameType: GameType.TRUTH_OR_DARE,
     }));
@@ -49,18 +51,21 @@ async function main() {
     {
       type: PromptType.WILDCARD,
       level: null,
+      category: null,
       text: "Everyone Drinks! (Piga sherehe!)",
       gameType: GameType.TRUTH_OR_DARE,
     },
     {
       type: PromptType.WILDCARD,
       level: null,
+      category: null,
       text: "The person to your left takes a double shot!",
       gameType: GameType.TRUTH_OR_DARE,
     },
     {
       type: PromptType.WILDCARD,
       level: null,
+      category: null,
       text: "Bartender's choice: Pick anyone in the room to take a shot.",
       gameType: GameType.TRUTH_OR_DARE,
     },
@@ -79,26 +84,44 @@ async function main() {
   const nhieToInsert = nhiePrompts.map((p: any) => ({
     type: PromptType.NEVER_HAVE_I_EVER,
     level: p.level as DifficultyLevel,
+    category: null,
     text: p.text,
     gameType: GameType.NEVER_HAVE_I_EVER,
   }));
 
-  const finalPool = [...promptsToInsert, ...wildcards, ...nhieToInsert];
+  // Load Charades prompts
+  console.log("Reading Charades prompts from charades.json...");
+  const charadesPath = path.join(process.cwd(), 'charades.json');
+  let charadesPromptsList: any[] = [];
+  if (fs.existsSync(charadesPath)) {
+    const charadesContent = fs.readFileSync(charadesPath, 'utf-8');
+    charadesPromptsList = JSON.parse(charadesContent);
+    console.log(`Parsed ${charadesPromptsList.length} Charades prompts.`);
+  }
+
+  const charadesToInsert = charadesPromptsList.map((p: any) => ({
+    type: null,
+    level: null,
+    category: p.category as Category,
+    text: p.text,
+    gameType: GameType.CHARADES,
+  }));
+
+  const finalPool = [...promptsToInsert, ...wildcards, ...nhieToInsert, ...charadesToInsert];
 
   console.log(`Inserting ${finalPool.length} prompts sequentially to prevent transaction timeouts...`);
   
-  for (let i = 0; i < finalPool.length; i++) {
-    const prompt = finalPool[i];
-    await prisma.prompt.create({
-      data: prompt,
+  // Insert in chunks of 50 to ensure Neon stability
+  const chunkSize = 50;
+  for (let i = 0; i < finalPool.length; i += chunkSize) {
+    const chunk = finalPool.slice(i, i + chunkSize);
+    console.log(`Inserting chunk ${i / chunkSize + 1} (${chunk.length} prompts)...`);
+    await prisma.prompt.createMany({
+      data: chunk,
     });
-    
-    if ((i + 1) % 50 === 0 || i === finalPool.length - 1) {
-      console.log(`Inserted ${i + 1} / ${finalPool.length} prompts...`);
-    }
   }
 
-  console.log("Successfully seeded database from sherehe.json.txt and never_have_i_ever.json!");
+  console.log("Successfully seeded database from all JSON files!");
 }
 
 main()
