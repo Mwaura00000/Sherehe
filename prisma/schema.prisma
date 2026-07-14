@@ -1,0 +1,33 @@
+datasource db {
+  provider = "postgresql"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+enum PromptType {
+  TRUTH
+  DARE
+  WILDCARD
+  NEVER_HAVE_I_EVER
+}
+
+enum DifficultyLevel {
+  WILD
+  SAVAGE
+}
+
+enum GameType {
+  TRUTH_OR_DARE
+  NEVER_HAVE_I_EVER
+}
+
+model Prompt {
+  id        String           @id @default(uuid())
+  type      PromptType
+  level     DifficultyLevel?
+  text      String
+  gameType  GameType         @default(TRUTH_OR_DARE)
+  createdAt DateTime         @default(now())
+}

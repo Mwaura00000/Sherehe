@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Outfit', sans-serif;
+
+  --color-neo-yellow: #FFE600;
+  --color-neo-blue: #0057FF;
+  --color-neo-red: #FF3B30;
+  --color-neo-green: #00C853;
+  --color-neo-purple: #8B5CF6;
+  --color-neo-orange: #FF9100;
+  
+  --shadow-neo: 4px 4px 0px 0px #000000;
+  --shadow-neo-lg: 8px 8px 0px 0px #000000;
+  --shadow-neo-sm: 2px 2px 0px 0px #000000;
+}
+
+body {
+  font-family: var(--font-outfit), sans-serif;
+  background-color: #FAF9F6;
+  color: #000000;
+}
+
+/* Custom Neo-Brutalist Utilities and Animations */
+.neo-border {
+  border: 4px solid #000000;
+}
+
+.neo-border-sm {
+  border: 2px solid #000000;
+}
+
+/* Hard drop shadows */
+.neo-shadow {
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+.neo-shadow-lg {
+  box-shadow: 8px 8px 0px 0px #000000;
+}
+
+.neo-shadow-sm {
+  box-shadow: 2px 2px 0px 0px #000000;
+}
+
+/* Active transitions */
+.neo-btn-press {
+  transition: all 0.1s ease;
+}
+
+.neo-btn-press:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px #000000;
+}
+
+.neo-btn-press-lg:active {
+  transform: translate(4px, 4px);
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+/* Wheel smooth spin transition */
+.wheel-spin-transition {
+  transition: transform 2.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Coming Soon Ribbon */
+.coming-soon-ribbon {
+  position: absolute;
+  top: 15px;
+  right: -30px;
+  background-color: #000000;
+  color: #FFFFFF;
+  padding: 4px 30px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  transform: rotate(45deg);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-top: 2px solid #FFFFFF;
+  border-bottom: 2px solid #FFFFFF;
+}
