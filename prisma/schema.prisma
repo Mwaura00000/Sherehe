@@ -27,8 +27,11 @@ enum GameType {
 enum Category {
   MOVIES
   SHENG
+  ANIMALS
   ACTIONS
   OBJECTS
+  IDIOMS
+  OCCUPATIONS
 }
 
 model Prompt {

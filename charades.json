@@ -1,1602 +1,602 @@
 [
-  {
-    "category": "MOVIES",
-    "text": "Nairobi Half Life"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Rafiki"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Softie"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The First Grader"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Watu Wote"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Disconnect"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Sincerely Daisy"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Subira"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Captain of Nakara"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Supa Modo"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Country Queen"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Titanic"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Avatar"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Inception"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Matrix"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Black Panther"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Lion King"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Gladiator"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Spirited Away"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Jurassic Park"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Godfather"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Pulp Fiction"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Dark Knight"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Forrest Gump"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Star Wars"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Avengers"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Iron Man"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Spider-Man"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Thor"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Captain America"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Black Widow"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Doctor Strange"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Black Panther: Wakanda Forever"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Encounter"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Shrek"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Toy Story"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Finding Nemo"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Incredibles"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Frozen"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Moana"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Coco"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Monsters Inc."
-  },
-  {
-    "category": "MOVIES",
-    "text": "Cars"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Ratatouille"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Wall-E"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Up"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Inside Out"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Zootopia"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Tangled"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Brave"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Little Mermaid"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Beauty and the Beast"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Aladdin"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Mulan"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Pocahontas"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Cinderella"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Sleeping Beauty"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Snow White"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Tarzan"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Hercules"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Hunchback of Notre Dame"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Jungle Book"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Dumbo"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Bambi"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Pinocchio"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Home Alone"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Jumanji"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Harry Potter"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Lord of the Rings"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Hobbit"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Pirates of the Caribbean"
-  },
-  {
-    "category": "MOVIES",
-    "text": "National Treasure"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Indiana Jones"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Mission: Impossible"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Fast & Furious"
-  },
-  {
-    "category": "MOVIES",
-    "text": "John Wick"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Die Hard"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Lethal Weapon"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Rush Hour"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Men in Black"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Ghostbusters"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Back to the Future"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Terminator"
-  },
-  {
-    "category": "MOVIES",
-    "text": "RoboCop"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Predator"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Alien"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Silence of the Lambs"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Shining"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Psycho"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Jaws"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Halloween"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Scream"
-  },
-  {
-    "category": "MOVIES",
-    "text": "A Nightmare on Elm Street"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Friday the 13th"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Exorcist"
-  },
-  {
-    "category": "MOVIES",
-    "text": "The Conjuring"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Insidious"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Paranormal Activity"
-  },
-  {
-    "category": "MOVIES",
-    "text": "Get Out"
-  },
-  {
-    "category": "MOVIES",
-    "text": "A Quiet Place"
-  },
-  {
-    "category": "SHENG",
-    "text": "Lamba Lolo"
-  },
-  {
-    "category": "SHENG",
-    "text": "Mbogi Genje"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kudunda"
-  },
-  {
-    "category": "SHENG",
-    "text": "Luku Safi"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kusalimia Watu"
-  },
-  {
-    "category": "SHENG",
-    "text": "Form Ni Gani"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kutesa Sherehe"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kufa Na Mtu"
-  },
-  {
-    "category": "SHENG",
-    "text": "Piga Sherehe"
-  },
-  {
-    "category": "SHENG",
-    "text": "Me Niko Rieng"
-  },
-  {
-    "category": "SHENG",
-    "text": "Wadhii Wangu"
-  },
-  {
-    "category": "SHENG",
-    "text": "Mbwembwe Mingi"
-  },
-  {
-    "category": "SHENG",
-    "text": "Moti Mpya"
-  },
-  {
-    "category": "SHENG",
-    "text": "Mbwakni Sana"
-  },
-  {
-    "category": "SHENG",
-    "text": "Tenje Yangu"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kutengeneza Runda"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuingia Baridi"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kusunda Doh"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kumada Kazi"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuhanya"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuchora Form"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuseti Mbogi"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kugotea Wasee"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kunyanya Bahati"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukata Maji"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukula Uroda"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kupiga Raundi"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuspin Kazi"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kucheza Chini"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuweka Stori"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kusomea Watu"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kufungua Boot"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kupenya Trafiki"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kujaza Mapik"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuseti Shughuli"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kumada Mzinga"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kushika Rada"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kugusa Chini"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kusuka Mipango"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kupiga Shughuli"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kusorora Wasee"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuhama Base"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kufunga Ndoa"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuingia Mat"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kupiga Chereko"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukula Kuku"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kucheza Riba"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuseti Luku"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kunyuria"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kushikisha"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuseti Mistari"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kusunda Chakula"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukata Ringi"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kupiga Kope"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kunywa Chai"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuingia Line"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kufungua Duka"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kusanya Wasee"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuvuta Upepo"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukula Hewa"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kupiga Domo"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kugusa Bahati"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuseti Bamba"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukata Nywele"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuingia Mtini"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kushika Hanger"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuseti System"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kunyonga Luku"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukata Keki"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kusunda Mzigo"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kupiga Nduru"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kucheza Pesa"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuseti Chapa"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kunywa Soda"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kusunda Simu"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kugotea Buda"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuseti Ngoma"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukata Rufaa"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuingia Box"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kupiga Picha"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukula Sherehe"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuseti Show"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukata Kamba"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuvunja Mfupa"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kusunda Maziwa"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kupiga Mswaki"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kucheza Gitaa"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuseti Mtambo"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kunywa Maji"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kusunda Nguo"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kugotea Madha"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuseti Taa"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukata Dawa"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuingia Barabara"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kupiga Soga"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukula Matunda"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuseti Mezani"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kukata Mti"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kuvunja Kikombe"
-  },
-  {
-    "category": "SHENG",
-    "text": "Kusunda Viatu"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Drinking a cold Tusker"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Boarding a speeding Nganya matatu"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Bargaining with a hawker at Gikomba"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Running from county askaris / kanjo"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Roasting nyama choma"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Chewing miraa / muguka"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Carrying a heavy kiondo bag"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Taking a selfie at KICC"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Dancing to Mugithi"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Paying with M-Pesa"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Stuck in Nairobi traffic"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Driving a boda boda in the rain"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Eating hot ugali with sukuma wiki"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Sweeping the floor with a broom"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Washing clothes in a basin"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Haggling for a fare with a matatu conductor"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Pound/making fufu or ugali"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Braiding someone's hair"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Playing checkers/dara under a tree"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Drinking chai in the morning"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Taking a shot of local gin"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Escaping a boda boda ticket"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Running to catch a matatu"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Walking through downtown Nairobi"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Buying smokie pasua at a trolley"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Frying samosas on the street"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Buying mutura in the evening"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Getting a haircut at a local barber"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Washing a dusty car"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Milking a cow in the shamba"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Plucking tea leaves in Limuru"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Harvesting maize on a farm"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Digging with a jembe"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Fetching water in a yellow jerrycan"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Carrying a sack of potatoes"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Cooking chapati on a tawa"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Boiling githeri in a sufuria"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Making a cup of Dawa tea"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Shaking hands with an elder"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Carrying a baby on the back with a shuka"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Buying second-hand clothes at Toi Market"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Telling a long story with hands"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Dancing to a local Gengetone song"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Playing football with a homemade ball"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Singing in a church choir"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Preaching inside a public bus"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Selling sweets in a traffic jam"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Riding a bicycle uphill"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Chasing a chicken around the compound"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Slaughtering a goat for a party"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Stretching before a marathon run"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Cheering for Harambee Stars"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Taking a call on a noisy street"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Buying fish at Kisumu market"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Rowing a boat on Lake Victoria"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Feeding safari ostriches"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Taking photos of a lion on safari"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Walking through Maasai Mara"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Buying carvings at Curio market"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Ironing clothes with a charcoal iron"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Light up a jiko stove"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Sweeping dust from the doorstep"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Walking in high heels on muddy roads"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Blowing a loud vuvuzela"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Tying a headscarf / duku"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Looking for lost keys in a dark room"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Counting a stack of shillings"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Opening a bottle with a key"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Eating sugarcane with teeth"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Drinking coconut water at the coast"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Swimming in the Indian Ocean"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Sunbathing on Diani beach"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Hiking up Mt. Kenya"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Crossing a suspension bridge"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Buying credit from a scratch card"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Sending a message on a slow network"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Playing the Nyatiti instrument"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Playing the drum during a dance"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Walking in a safari park"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Watching the sunset over the Rift Valley"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Chasing monkeys away from crops"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Selling roasted maize on the roadside"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Pasting posters on a wall"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Climbing a coconut tree"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Carrying firewood on the head"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Washing windows on a skyscraper"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Tuning a guitar"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Tying shoelaces"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Directing traffic at a busy junction"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Pouring tea from a high distance"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Tasting spicy pilau"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Peeling a pile of potatoes"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Feeding local goats"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Fixing a punctured tire"
-  },
-  {
-    "category": "ACTIONS",
-    "text": "Drinking milk straight from a gourd"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Matatu"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Shuka"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Boda Boda / Nduthi"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Sukuma Wiki"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Tusker Bottle"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Jiko Stove"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Kiondo Basket"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Sandals"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Safari Boots"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Nyama Choma Grill"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Sufuria Pot"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Jembe Hoe"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Safaricom Airtime Card"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Vuvuzela"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Jerrycan of Water"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "M-Pesa Shop Banner"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Mutura Grill"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Smokie Pasua Trolley"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Chapati Rolling Pin"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "KICC Tower"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Kenyatta University Bus"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Spear"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Calabash Gourd"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Mekko Gas Cylinder"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Charcoal Iron"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Wooden Cooking Spoon"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Handmade Football"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Crate of Soda"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Yellow Handcart / Mkokoteni"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Shield"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Bicycle with Milk Cans"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Tea Picking Basket"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Coffee Beans Sack"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Panga Machete"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Boda Boda Helmet"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Matatu Horn"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Sheng Dictionary"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Safari Hat"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Dawa Cocktail Glass"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Ugali Cooking Stick"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Jerrycan of Milk"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Wooden Stool"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Bead Necklace"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Bead Bracelet"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Walking Stick"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Club / Rungu"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Clay Pot"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Shuka Blanket"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Traditional Shield"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Safari Binoculars"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Safari Car"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Lake Victoria Boat"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Coconut Shell Cup"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Fishing Net"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Sugar Cane Stick"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Mango Basket"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Banana Bunch"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Avocado Sack"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Macadamia Nut Sheller"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Cashew Nut Packet"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Street Samosa Tray"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Street Sweet Box"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Kerosene Lamp"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Flashlight / Tochi"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Umbrella"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Muddy Safari Boots"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Raincoat"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Leather Sandals"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Bead Earring"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Bead Headband"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Mugithi Acoustic Guitar"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Church Drum"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Nyatiti"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Adungu Harp"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Kayamba Shaker"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Vuvuzela Horn"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Harambee Stars Jersey"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Kenya Flag Badge"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Safaricom Sim Card"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "M-Pesa Ledger Book"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Boda Boda Key"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Jerrycan of Paraffin"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Sufuria Lid"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Metal Sufuria Rack"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Kiondo Handbag"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Shopping Net Bag"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Curio Carving"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Ebony Wood Carving"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Soapstone Animal"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Kisii Stone Carving"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Leather Shield"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Safari Camping Tent"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Safari Sleeping Bag"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Safari Water Bottle"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Maasai Bead Belt"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Tusker Cider Can"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Tusker Lite Bottle"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "White Cap Bottle"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Guinness Bottle"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Local Gin Sachet"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Mutura Knife"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Safari Boots Laces"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Water Pump"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Kerosene Stove"
-  },
-  {
-    "category": "OBJECTS",
-    "text": "Wheelbarrow"
-  }
+{"gameType":"CHARADES","category":"MOVIES","text":"Black Panther"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Avengers Endgame"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Titanic"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Lion King"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Matrix"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Jurassic Park"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Fast and Furious"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Mission Impossible"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Harry Potter"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Lord of the Rings"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Star Wars"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Spider-Man"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Batman"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Superman"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Wonder Woman"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Game of Thrones"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Breaking Bad"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Walking Dead"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Money Heist"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Squid Game"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Stranger Things"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Friends"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Simpsons"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Family Guy"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Big Bang Theory"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Narcos"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Crown"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Peaky Blinders"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Sherlock"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Doctor Who"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Office"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Parks and Recreation"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Brooklyn Nine-Nine"},
+{"gameType":"CHARADES","category":"MOVIES","text":"How I Met Your Mother"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Two and a Half Men"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Fresh Prince"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Living in Bondage"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Wedding Party"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Chief Daddy"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Lionheart"},
+{"gameType":"CHARADES","category":"MOVIES","text":"King of Boys"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Figurine"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Nairobi Half Life"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Kati Kati"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Rafiki"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Sincerely Daisy"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Poacher"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The First Grader"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Supa Modo"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Inception"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Interstellar"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Dark Knight"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Shawshank Redemption"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Pulp Fiction"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Forrest Gump"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Godfather"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Goodfellas"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Scarface"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Terminator"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Back to the Future"},
+{"gameType":"CHARADES","category":"MOVIES","text":"E.T."},
+{"gameType":"CHARADES","category":"MOVIES","text":"Jurassic World"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Avatar"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Infinity War"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Captain America"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Iron Man"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Thor"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Guardians of the Galaxy"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Deadpool"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Logan"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Wolverine"},
+{"gameType":"CHARADES","category":"MOVIES","text":"X-Men"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Incredibles"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Toy Story"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Finding Nemo"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Frozen"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Moana"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Jungle Book"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Aladdin"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Cinderella"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Beauty and the Beast"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Little Mermaid"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Princess and the Frog"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Tangled"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Brave"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Inside Out"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Coco"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Soul"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Luca"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Encanto"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Croods"},
+{"gameType":"CHARADES","category":"MOVIES","text":"How to Train Your Dragon"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Kung Fu Panda"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Despicable Me"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Minions"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Sing"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Boss Baby"},
+{"gameType":"CHARADES","category":"MOVIES","text":"The Secret Life of Pets"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Zootopia"},
+{"gameType":"CHARADES","category":"MOVIES","text":"Madagascar"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Lion"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Elephant"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Giraffe"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Monkey"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Snake"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Eagle"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Dolphin"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Shark"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Whale"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Penguin"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Polar Bear"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Panda"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Tiger"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Leopard"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Cheetah"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Hyena"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Crocodile"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Alligator"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Hippopotamus"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Rhinoceros"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Zebra"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Buffalo"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Antelope"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Gazelle"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Kangaroo"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Koala"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Sloth"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Armadillo"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Porcupine"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Hedgehog"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Otter"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Beaver"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Raccoon"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Squirrel"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Chipmunk"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Rat"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Mouse"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Hamster"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Guinea Pig"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Ferret"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Horse"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Cow"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Goat"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Sheep"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Pig"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Dog"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Cat"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Rabbit"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Fox"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Wolf"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Bear"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Moose"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Deer"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Reindeer"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Camel"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Llama"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Alpaca"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Donkey"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Mule"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Bison"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Wildebeest"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Impala"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Owl"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Parrot"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Peacock"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Flamingo"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Swan"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Goose"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Duck"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Chicken"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Rooster"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Turkey"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Pigeon"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Dove"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Crow"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Raven"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Seagull"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Pelican"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Stork"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Ostrich"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Frog"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Toad"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Salamander"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Turtle"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Tortoise"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Lizard"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Gecko"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Iguana"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Chameleon"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Jellyfish"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Octopus"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Squid"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Starfish"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Crab"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Lobster"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Shrimp"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Butterfly"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Bee"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Ant"},
+{"gameType":"CHARADES","category":"ANIMALS","text":"Spider"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Brush teeth"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Comb hair"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Shave face"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Wash face"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Apply makeup"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Take a shower"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Get dressed"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Put on shoes"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Tie shoelaces"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Open door"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Close door"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Lock door"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Unlock door"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Turn on light"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Turn off light"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Change lightbulb"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Fix a leak"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Cook food"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Fry an egg"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Boil water"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Chop vegetables"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Stir soup"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Taste food"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Eat with spoon"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Eat with fork"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Eat with chopsticks"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Drink water"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Pour a drink"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Slice bread"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Toast bread"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Butter bread"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Make sandwich"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Peel banana"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Eat apple"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Squeeze orange"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Juice orange"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Carry bag"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Lift weights"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Push a cart"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Pull a rope"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Climb ladder"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Climb tree"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Jump rope"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Skip"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Run"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Jog"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Sprint"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Walk"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Stroll"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"March"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Salute"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Wave hand"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Point finger"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Point at self"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Thumbs up"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Thumbs down"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Shrug shoulders"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Nod head"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Shake head"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Wink eye"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Blow kiss"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Hug someone"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Handshake"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"High five"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Fist bump"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Kick ball"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Throw ball"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Catch ball"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Bounce ball"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Hit baseball"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Swing bat"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Play tennis"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Play piano"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Play guitar"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Play drums"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Dance"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Sway"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Twirl"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Spin"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Bow"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Curtsy"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Sit down"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Stand up"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Lie down"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Sleep"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Snore"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Yawn"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Stretch"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Exercise"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Lift child"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Carry baby"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Rock baby"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Change diaper"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Feed baby"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Give bath"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Dry hair"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Brush hair"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Style hair"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Trim nails"},
+{"gameType":"CHARADES","category":"ACTIONS","text":"Apply lipstick"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Umbrella"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Smartphone"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Laptop"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Charger"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Keys"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Wallet"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Pen"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Pencil"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Book"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Newspaper"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Watch"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Ring"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Necklace"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Bracelet"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Earring"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Belt"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Hat"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Cap"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Jacket"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Coat"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Sweater"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Shirt"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Pants"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Shorts"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Dress"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Skirt"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Scarf"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Tie"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Socks"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Shoes"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Sandals"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Boots"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Glasses"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Sunglasses"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Comb"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Brush"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Mirror"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Towel"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Soap"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Shampoo"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Toothbrush"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Toothpaste"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Dental floss"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Razor"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Shaving cream"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Perfume"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Deodorant"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Lotion"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Lip balm"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Nail clipper"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Tissue"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Paper towel"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Napkin"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Plate"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Bowl"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Cup"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Mug"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Glass"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Spoon"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Fork"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Knife"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Chopsticks"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Kettle"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Pot"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Pan"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Spatula"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Ladle"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Colander"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Cutting board"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Jar"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Bottle"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Can"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Box"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Bag"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Backpack"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Suitcase"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Briefcase"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Purse"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Clock"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Calendar"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Map"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Compass"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Flashlight"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Battery"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Candle"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Match"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Lighter"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Rope"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Chain"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Lock"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Padlock"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Keychain"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Broom"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Mop"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Bucket"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Dustpan"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Radio"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Television"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Couch"},
+{"gameType":"CHARADES","category":"OBJECTS","text":"Pillow"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Break a leg"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"It's raining cats and dogs"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Spill the tea"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Hit the nail on the head"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Break the ice"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Kick the bucket"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Bite the bullet"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Cut corners"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"A piece of cake"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Let the cat out of the bag"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Barking up the wrong tree"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Burn the midnight oil"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Cry over spilt milk"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Call it a day"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Cold feet"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Cost an arm and a leg"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Cut to the chase"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Don't count your chickens"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Every cloud has a silver lining"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Face the music"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Get out of hand"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Give the green light"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Go the extra mile"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Hang in there"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Hit the sack"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Hold your horses"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"In the same boat"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"It takes two to tango"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Jump on the bandwagon"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Keep an eye on"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Let sleeping dogs lie"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Make a long story short"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Miss the boat"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Once in a blue moon"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Play devil's advocate"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Pull someone's leg"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Put all your eggs in one basket"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"See eye to eye"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Steal someone's thunder"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Take with a grain of salt"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"The ball is in your court"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Throw in the towel"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Turn a blind eye"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Under the weather"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Up in the air"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Wear your heart on your sleeve"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"When pigs fly"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"You can't judge a book by its cover"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"A blessing in disguise"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Better late than never"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Bite off more than you can chew"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Break the bank"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Butter someone up"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Clean slate"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Couch potato"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Down to earth"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Elephant in the room"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Fish out of water"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Give the benefit of the doubt"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Go down in flames"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Hear it on the grapevine"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Hold your tongue"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"In hot water"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Let your hair down"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Make ends meet"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Not playing with a full deck"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Off the hook"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"On thin ice"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Over the moon"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Pencil in"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Push the envelope"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Raise the bar"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Ring a bell"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Rocket science"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Save for a rainy day"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Shoot from the hip"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Sit on the fence"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Skate on thin ice"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Sleep on it"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Speak of the devil"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Stick to your guns"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Strike while the iron is hot"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Take a back seat"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"The best of both worlds"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"The last straw"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Through thick and thin"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"To each their own"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Tongue in cheek"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Two peas in a pod"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Under the table"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Water under the bridge"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"What goes around comes around"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"You can't have your cake and eat it too"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Beat around the bush"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Better safe than sorry"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Burn bridges"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Cross that bridge when you come to it"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Easy come, easy go"},
+{"gameType":"CHARADES","category":"IDIOMS","text":"Fortune favours the bold"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Teacher"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Doctor"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Nurse"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Chef"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Pilot"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Flight attendant"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Police officer"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Firefighter"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Soldier"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Sailor"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Driver"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Boda boda rider"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Matatu conductor"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Mechanic"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Electrician"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Plumber"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Carpenter"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Mason"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Painter"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Farmer"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Fisherman"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Butcher"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Baker"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Tailor"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Shoemaker"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Barber"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Hairdresser"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Makeup artist"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Photographer"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Journalist"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Reporter"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Lawyer"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Judge"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Accountant"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Banker"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Cashier"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Shopkeeper"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Salesperson"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Marketer"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Engineer"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Architect"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Surveyor"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Geologist"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Scientist"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Chemist"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Pharmacist"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Dentist"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Veterinarian"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Zookeeper"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Park ranger"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Tour guide"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Actor"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Musician"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Dancer"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Singer"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"DJ"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Radio host"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"TV presenter"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"News anchor"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Director"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Producer"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Screenwriter"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Author"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Poet"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Artist"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Sculptor"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Cartoonist"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Animator"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Graphic designer"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Web developer"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Programmer"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"IT specialist"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Network administrator"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Database administrator"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"System analyst"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Cybersecurity expert"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Data scientist"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Statistician"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Economist"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Financial analyst"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Investment banker"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Insurance agent"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Real estate agent"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Property manager"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Landlord"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Janitor"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Cleaner"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Housekeeper"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Nanny"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Babysitter"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Gardener"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Landscaper"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Pool cleaner"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Window cleaner"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Delivery driver"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Postal worker"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Courier"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Taxi driver"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Bus driver"},
+{"gameType":"CHARADES","category":"OCCUPATIONS","text":"Train driver"}
 ]
+

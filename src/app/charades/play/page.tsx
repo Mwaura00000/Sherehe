@@ -7,7 +7,7 @@ import { Trophy, ArrowLeft, RefreshCw, X, Play, SkipForward, CheckCircle2, Alert
 
 interface Prompt {
   id: string;
-  category: "MOVIES" | "SHENG" | "ACTIONS" | "OBJECTS";
+  category: "MOVIES" | "SHENG" | "ANIMALS" | "ACTIONS" | "OBJECTS" | "IDIOMS" | "OCCUPATIONS";
   text: string;
 }
 
