@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import ServiceWorkerRegister from "./sw-register";
+import InstallPrompt from "./install-prompt";
 
 export const metadata: Metadata = {
   title: "Sherehe - Kenyan Party Game Arena",
@@ -16,6 +17,7 @@ export default function RootLayout({
     <html lang="en" className="h-full antialiased">
       <body className="font-sans min-h-full bg-[#FAF9F6] text-black selection:bg-neo-yellow selection:text-black">
         <ServiceWorkerRegister />
+        <InstallPrompt />
         {children}
       </body>
     </html>
