@@ -213,31 +213,32 @@ export default function CharadesPlay() {
   }, [timerLimit]);
 
   // Timer screen: Got It! — mark prompt as used, pull next, increment score
-  const handleGotIt = useCallback(() => {
-    setActivePrompt((current) => {
-      if (!current) return current;
-      // Mark prompt as used immediately via ref so next pull sees it
-      setUsedPromptIds((prev) => {
-        const next = [...prev, current.id];
-        usedPromptIdsRef.current = next;
-        return next;
-      });
-      setWordsThisTurn((w) => w + 1);
-      const nextPrompt = pullRandomPrompt(current.id);
-      return nextPrompt;
-    });
-  }, [pullRandomPrompt]);
+  // NOTE: Do NOT nest setState calls inside setActivePrompt's updater — React StrictMode
+  // runs functional updaters twice (to detect side-effects), which would double-count words.
+  const handleGotIt = () => {
+    if (!activePrompt) return;
 
-  // Timer screen: Skip — pull next prompt but do NOT count it or mark as used permanently
-  const handleTimerSkip = useCallback(() => {
-    setActivePrompt((current) => {
-      if (!current || skipsThisTurn >= 3) return current;
-      setSkipsThisTurn((s) => s + 1);
-      // skipped prompts are NOT added to usedPromptIds — they may come back
-      const nextPrompt = pullRandomPrompt(current.id);
-      return nextPrompt;
-    });
-  }, [skipsThisTurn, pullRandomPrompt]);
+    // Synchronously mark as used in the ref so pullRandomPrompt sees it immediately
+    const nextUsedIds = [...usedPromptIdsRef.current, activePrompt.id];
+    usedPromptIdsRef.current = nextUsedIds;
+    setUsedPromptIds(nextUsedIds);
+
+    // Increment word count (flat, not inside another setter)
+    setWordsThisTurn((w) => w + 1);
+
+    // Pull next prompt and display it
+    const nextPrompt = pullRandomPrompt(activePrompt.id);
+    setActivePrompt(nextPrompt);
+  };
+
+  // Timer screen: Skip — pull next prompt, do NOT mark as used or count toward score
+  const handleTimerSkip = () => {
+    if (!activePrompt || skipsThisTurn >= 3) return;
+    setSkipsThisTurn((s) => s + 1);
+    const nextPrompt = pullRandomPrompt(activePrompt.id);
+    setActivePrompt(nextPrompt);
+  };
+
 
   // Summary Continue: commit scores and check win conditions
   const handleSummaryContinue = useCallback(() => {
