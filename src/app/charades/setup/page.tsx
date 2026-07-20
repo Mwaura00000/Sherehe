@@ -18,7 +18,7 @@ export default function CharadesSetup() {
   const [teamB, setTeamB] = useState<string[]>([]);
   
   // Configurations
-  const [selectedCategories, setSelectedCategories] = useState<string[]>(["MOVIES", "ANIMALS", "ACTIONS", "OBJECTS", "IDIOMS", "OCCUPATIONS"]);
+  const [selectedCategories, setSelectedCategories] = useState<string[]>(["MOVIES", "ANIMALS", "OBJECTS", "IDIOMS", "OCCUPATIONS"]);
   const [timerLength, setTimerLength] = useState<30 | 45 | 60>(45);
   const [winCondition, setWinCondition] = useState<"POINTS_15" | "POINTS_25" | "ROUNDS_5">("POINTS_15");
 
@@ -114,7 +114,6 @@ export default function CharadesSetup() {
   const categories = [
     { id: "MOVIES", label: "Movies", desc: "Blockbusters, classics, and series" },
     { id: "ANIMALS", label: "Animals", desc: "Mammals, birds, reptiles, and insects" },
-    { id: "ACTIONS", label: "Actions", desc: "Daily habits, sports, and expressions" },
     { id: "OBJECTS", label: "Objects", desc: "Everyday tools, clothing, and items" },
     { id: "IDIOMS", label: "Idioms", desc: "Common proverbs and figure of speech" },
     { id: "OCCUPATIONS", label: "Occupations", desc: "Jobs, careers, and roles" },
