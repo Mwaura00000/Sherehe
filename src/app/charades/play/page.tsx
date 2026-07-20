@@ -161,25 +161,29 @@ function reducer(state: State, action: Action): State {
 
       const isRoundEnd = state.currentTurnIndex === state.turnOrder.length - 1;
 
-      // Check points-based win
-      if (state.winCondition === "POINTS_15" || state.winCondition === "POINTS_25") {
-        const limit = state.winCondition === "POINTS_15" ? 15 : 25;
-        if (newScores[scoreKey] >= limit) {
+      // Check for End of Game (only at the end of a full round to ensure fair turns)
+      if (isRoundEnd) {
+        let gameFinished = false;
+        if (state.winCondition === "POINTS_15" || state.winCondition === "POINTS_25") {
+          const limit = state.winCondition === "POINTS_15" ? 15 : 25;
+          const maxScore = Math.max(...Object.values(newScores));
+          if (maxScore >= limit) gameFinished = true;
+        } else if (state.winCondition === "ROUNDS_5" && state.currentRound >= 5) {
+          gameFinished = true;
+        }
+
+        if (gameFinished) {
+          if (state.gameMode === "TEAMS" && newScores["A"] === newScores["B"]) {
+            return { ...state, scores: newScores, screen: "SUDDEN_DEATH", suddenDeathTurnsLeft: 2, wordsThisTurn: 0, skipsThisTurn: 0, activePrompt: null };
+          }
+          const maxScore = Math.max(...Object.values(newScores));
+          const tied = Object.keys(newScores).filter(k => newScores[k] === maxScore).length > 1;
+          if (tied) {
+            // Give everyone one more turn
+            return { ...state, scores: newScores, screen: "SUDDEN_DEATH", suddenDeathTurnsLeft: state.turnOrder.length, wordsThisTurn: 0, skipsThisTurn: 0, activePrompt: null };
+          }
           return { ...state, scores: newScores, screen: "SCOREBOARD", wordsThisTurn: 0, skipsThisTurn: 0, activePrompt: null };
         }
-      }
-
-      // Check rounds-based win
-      if (state.winCondition === "ROUNDS_5" && isRoundEnd && state.currentRound === 5) {
-        if (state.gameMode === "TEAMS" && newScores["A"] === newScores["B"]) {
-          return { ...state, scores: newScores, screen: "SUDDEN_DEATH", suddenDeathTurnsLeft: 2, wordsThisTurn: 0, skipsThisTurn: 0, activePrompt: null };
-        }
-        const maxScore = Math.max(...Object.values(newScores));
-        const tied = Object.keys(newScores).filter(k => newScores[k] === maxScore).length > 1;
-        if (tied) {
-          return { ...state, scores: newScores, screen: "SUDDEN_DEATH", suddenDeathTurnsLeft: 2, wordsThisTurn: 0, skipsThisTurn: 0, activePrompt: null };
-        }
-        return { ...state, scores: newScores, screen: "SCOREBOARD", wordsThisTurn: 0, skipsThisTurn: 0, activePrompt: null };
       }
 
       // Sudden death progression
