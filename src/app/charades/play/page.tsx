@@ -241,79 +241,81 @@ export default function CharadesPlay() {
 
   // Summary Continue: commit scores and check win conditions
   const handleSummaryContinue = useCallback(() => {
-    setScores((prevScores) => {
-      const active = turnOrder[currentTurnIndex];
-      if (!active) return prevScores;
+    const active = turnOrder[currentTurnIndex];
+    if (!active) return;
 
-      const newScores = { ...prevScores };
-      const scoreKey = gameMode === "FREE_FOR_ALL" ? active.name : active.team || "A";
-      newScores[scoreKey] = (newScores[scoreKey] || 0) + wordsThisTurn;
+    // 1. Compute new scores
+    const scoreKey = gameMode === "FREE_FOR_ALL" ? active.name : active.team || "A";
+    const newScores = { ...scores };
+    newScores[scoreKey] = (newScores[scoreKey] || 0) + wordsThisTurn;
 
-      // Reset turn params
-      setSkipsThisTurn(0);
-      setWordsThisTurn(0);
-      setActivePrompt(null);
+    // 2. Reset per-turn counters
+    setSkipsThisTurn(0);
+    setWordsThisTurn(0);
+    setActivePrompt(null);
 
-      // Win condition check
-      if (winCondition === "POINTS_15" || winCondition === "POINTS_25") {
-        const limit = winCondition === "POINTS_15" ? 15 : 25;
-        if (newScores[scoreKey] >= limit) {
-          triggerConfetti();
-          setCurrentScreen("SCOREBOARD");
-          return newScores;
+    // 3. Apply new scores
+    setScores(newScores);
+
+    // 4. Check win: points threshold
+    if (winCondition === "POINTS_15" || winCondition === "POINTS_25") {
+      const limit = winCondition === "POINTS_15" ? 15 : 25;
+      if (newScores[scoreKey] >= limit) {
+        triggerConfetti();
+        setCurrentScreen("SCOREBOARD");
+        return;
+      }
+    }
+
+    const isRoundEnd = currentTurnIndex === turnOrder.length - 1;
+
+    // 5. Check win: 5-rounds condition
+    if (winCondition === "ROUNDS_5" && isRoundEnd && currentRound === 5) {
+      if (gameMode === "TEAMS") {
+        if (newScores["A"] === newScores["B"]) {
+          setSuddenDeathTurnsLeft(2);
+          setCurrentScreen("SUDDEN_DEATH");
+          return;
+        }
+      } else {
+        const maxScore = Math.max(...Object.values(newScores));
+        const winners = Object.keys(newScores).filter((k) => newScores[k] === maxScore);
+        if (winners.length > 1) {
+          setSuddenDeathTurnsLeft(winners.length);
+          setCurrentScreen("SUDDEN_DEATH");
+          return;
         }
       }
+      triggerConfetti();
+      setCurrentScreen("SCOREBOARD");
+      return;
+    }
 
-      const isRoundEnd = currentTurnIndex === turnOrder.length - 1;
-
-      if (winCondition === "ROUNDS_5" && isRoundEnd && currentRound === 5) {
-        if (gameMode === "TEAMS") {
-          if (newScores["A"] === newScores["B"]) {
-            setSuddenDeathTurnsLeft(2);
-            setCurrentScreen("SUDDEN_DEATH");
-            return newScores;
-          }
-        } else {
-          const maxScore = Math.max(...Object.values(newScores));
-          const winners = Object.keys(newScores).filter((k) => newScores[k] === maxScore);
-          if (winners.length > 1) {
-            setSuddenDeathTurnsLeft(winners.length);
-            setCurrentScreen("SUDDEN_DEATH");
-            return newScores;
-          }
+    // 6. Sudden death progression
+    if (suddenDeathTurnsLeft > 0) {
+      const nextTurns = suddenDeathTurnsLeft - 1;
+      setSuddenDeathTurnsLeft(nextTurns);
+      if (nextTurns === 0) {
+        if (gameMode === "TEAMS" && newScores["A"] === newScores["B"]) {
+          setSuddenDeathTurnsLeft(2);
+          setCurrentScreen("SUDDEN_DEATH");
+          return;
         }
         triggerConfetti();
         setCurrentScreen("SCOREBOARD");
-        return newScores;
+        return;
       }
+    }
 
-      // Sudden death progression
-      if (suddenDeathTurnsLeft > 0) {
-        const nextTurns = suddenDeathTurnsLeft - 1;
-        setSuddenDeathTurnsLeft(nextTurns);
-        if (nextTurns === 0) {
-          if (gameMode === "TEAMS" && newScores["A"] === newScores["B"]) {
-            setSuddenDeathTurnsLeft(2);
-            setCurrentScreen("SUDDEN_DEATH");
-            return newScores;
-          }
-          triggerConfetti();
-          setCurrentScreen("SCOREBOARD");
-          return newScores;
-        }
-      }
-
-      // Advance turn pointer
-      if (isRoundEnd) {
-        setCurrentRound((r) => r + 1);
-        setCurrentTurnIndex(0);
-      } else {
-        setCurrentTurnIndex((i) => i + 1);
-      }
-      setCurrentScreen("HANDOFF");
-      return newScores;
-    });
-  }, [turnOrder, currentTurnIndex, gameMode, wordsThisTurn, winCondition, currentRound, suddenDeathTurnsLeft]);
+    // 7. Advance turn pointer — these are now top-level, not nested inside another setter
+    if (isRoundEnd) {
+      setCurrentRound((r) => r + 1);
+      setCurrentTurnIndex(0);
+    } else {
+      setCurrentTurnIndex((prev) => prev + 1);
+    }
+    setCurrentScreen("HANDOFF");
+  }, [turnOrder, currentTurnIndex, scores, gameMode, wordsThisTurn, winCondition, currentRound, suddenDeathTurnsLeft]);
 
   const handleStartSuddenDeath = useCallback(() => {
     setCurrentScreen("HANDOFF");
